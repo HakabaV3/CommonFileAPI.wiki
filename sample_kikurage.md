@@ -45,7 +45,11 @@ odFS
   .mkdir('./folder')
   .cd('./folder')
   .mkdir('./sub_folder');
+```
 
+### ストレージ間の移動
+
+```
 let gdFS = new FileSystem<GoogleDrive>();
 
 // mv<T> : (src:(string|FileSystem<U>), dest:(string|FileSystem<U>)) -> FileSystem<T>
