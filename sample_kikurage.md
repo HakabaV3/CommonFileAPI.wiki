@@ -17,9 +17,9 @@ gdFS.mkdir('./folderB');
 ### 基本的にUnixコマンド準拠
 
 ```TypeScript
-let odFS = new FileSystem<GoogleDrive>();
+let odFS = new FileSystem<OneDrive>();
 
-gdFS.mkdir('./folder');
+odFS.mkdir('./folder');
 
 let items: FileSystem<OneDrive>.File = odFS.ls('./');
 
