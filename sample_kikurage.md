@@ -42,8 +42,8 @@ let odFS = new FileSystem<OneDrive>();
 
 odFS
   .mkdir('./folder')
-  .cd('./folder)
-  .mkdir('./sub_folder);
+  .cd('./folder')
+  .mkdir('./sub_folder');
 
 let gdFS = new FileSystem<GoogleDrive>();
 
