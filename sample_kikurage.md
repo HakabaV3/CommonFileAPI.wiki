@@ -43,6 +43,7 @@ gdFS.mkdir('./folderB');
 - `mv`
 - `cd`
 - `rm`
+- `mkdir`
 - `find`
 
 ```TypeScript
