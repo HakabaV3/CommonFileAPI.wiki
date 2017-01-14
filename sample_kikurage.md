@@ -10,10 +10,10 @@
 
 ストレージTのファイルシステム
 
-- FileSystem<Local>
-- FileSystem<GoogleDrive>
-- FileSystem<DropBox>
-- FileSystem<OneDrive>
+- `FileSystem<Local>`
+- `FileSystem<GoogleDrive>`
+- `FileSystem<DropBox>`
+- `FileSystem<OneDrive>`
 - ...
 
 ### `FileSystem<T>.File`
