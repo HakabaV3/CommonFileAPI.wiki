@@ -3,6 +3,7 @@
 ## TODO
 
 - OAuth・初期化どうする？どう統一化する？
+- 各エンティティが持つべきプロパティ
 
 ## 構造体・エンティティ
 
@@ -37,6 +38,11 @@ gdFS.mkdir('./folderB');
 ```
 
 ### 基本的にUnixコマンド準拠
+
+- `ls`
+- `mv`
+- `cd`
+- `rm`
 
 ```TypeScript
 let odFS = new FileSystem<OneDrive>();
