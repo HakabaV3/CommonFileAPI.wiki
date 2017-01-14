@@ -1,5 +1,11 @@
 `FileSystem`
 
+## 構造体・エンティティ
+
+`FileSystem`
+
+`File`
+
 ### フォルダを作る
 
 ```TypeScript
@@ -24,4 +30,15 @@ odFS.mkdir('./folder');
 let items: FileSystem<OneDrive>.File = odFS.ls('./');
 
 odFS.rm('./folder', recursive=true, force=true);
+```
+
+### Chain
+
+```TypeScript
+let odFS = new FileSystem<OneDrive>();
+
+odFS
+  .mkdir('./folder')
+  .mv('./folder)
+  .mkdir('./sub_folder);
 ```
