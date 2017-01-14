@@ -49,7 +49,7 @@ odFS
 
 ### ストレージ間の移動
 
-```
+```TypeScript
 let gdFS = new FileSystem<GoogleDrive>();
 
 // mv<T> : (src:(string|FileSystem<U>), dest:(string|FileSystem<U>)) -> FileSystem<T>
