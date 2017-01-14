@@ -10,6 +10,12 @@
 
 ストレージTのファイルシステム
 
+- FileSystem<Local>
+- FileSystem<GoogleDrive>
+- FileSystem<DropBox>
+- FileSystem<OneDrive>
+- ...
+
 ### `FileSystem<T>.File`
 
 ストレージTのノード（ファイル、フォルダを含む）
