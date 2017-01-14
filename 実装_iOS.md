@@ -91,7 +91,7 @@ struct Directory: Node {
 
 
 ## クライアント側の実装
-```
+```swift
 final class GoogleDriveFileSystem: FileSystem {
     func home() -> Directory {
         return Directory(fileSystem: self, metaData: MetaData())
