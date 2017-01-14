@@ -37,8 +37,8 @@ odFS.rm('./folder', recursive=true, force=true);
 ```TypeScript
 let odFS = new FileSystem<OneDrive>();
 
-# mkdir<T> : (path:string) -> FileSystem<T>
-# mv<T> : (path:string) -> FileSystem<T>
+// mkdir<T> : (path:string) -> FileSystem<T>
+// mv<T> : (path:string) -> FileSystem<T>
 
 odFS
   .mkdir('./folder')
