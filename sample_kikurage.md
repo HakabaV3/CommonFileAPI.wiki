@@ -52,7 +52,10 @@ odFS
 ```TypeScript
 let gdFS = new FileSystem<GoogleDrive>();
 
-// mv<T> : (src:(string|FileSystem<U>), dest:(string|FileSystem<U>)) -> FileSystem<T>
+// mv<T> : ( src:(string|FileSystem<U>), dest:(string|FileSystem<U>) ) -> FileSystem<T>
 
 odFS.mv('./folder', gsFS('./workspace'));
+
+// @TODO: ここはクライアント自信が仲介?
+//  Onderive--(Download)-->クライアント--(Upload)-->GoogleDrive
 ```
