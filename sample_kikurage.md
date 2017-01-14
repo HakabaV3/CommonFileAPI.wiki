@@ -27,8 +27,6 @@ let odFS = new FileSystem<OneDrive>();
 
 odFS.mkdir('./folder');
 
-let items: FileSystem<OneDrive>.File = odFS.ls('./');
-
 //@TODO オプションは構造体のほうが良いのでは？
 odFS.rm('./folder', recursive=true, force=true);
 ```
