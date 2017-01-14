@@ -33,6 +33,14 @@ let items: FileSystem<OneDrive>.File = odFS.ls('./');
 odFS.rm('./folder', recursive=true, force=true);
 ```
 
+```TypeScript
+let dbFS = new FileSystem<DropBox>();
+
+// ls<T> : (path: (string|FileSystem<T>.File)) -> FileSystem<T>.File[]
+
+let items = odFS.ls('./');
+```
+
 ### Chain
 
 ```TypeScript
