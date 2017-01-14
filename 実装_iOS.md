@@ -1,5 +1,5 @@
 ## SDK側の実装
-```
+```swift
 enum FileSystemError: Error {
     case notMatch
 }
