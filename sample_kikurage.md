@@ -38,10 +38,16 @@ odFS.rm('./folder', recursive=true, force=true);
 let odFS = new FileSystem<OneDrive>();
 
 // mkdir<T> : (path:string) -> FileSystem<T>
-// mv<T> : (path:string) -> FileSystem<T>
+// cd<T> : (path:string) -> FileSystem<T>
 
 odFS
   .mkdir('./folder')
-  .mv('./folder)
+  .cd('./folder)
   .mkdir('./sub_folder);
+
+let gdFS = new FileSystem<GoogleDrive>();
+
+// mv<T> : (src:(string|FileSystem<U>), dest:(string|FileSystem<U>)) -> FileSystem<T>
+
+odFS.mv('./folder', gsFS('./workspace'));
 ```
