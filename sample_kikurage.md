@@ -57,5 +57,5 @@ let gdFS = new FileSystem<GoogleDrive>();
 odFS.mv('./folder', gsFS('./workspace'));
 
 // @TODO: ここはクライアント自信が仲介?
-//  Onedrive --(Download)--> クライアント --(Upload)--> GoogleDrive
+//  OneDrive --(Download)--> クライアント --(Upload)--> GoogleDrive
 ```
