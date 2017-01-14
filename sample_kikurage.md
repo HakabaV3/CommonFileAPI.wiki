@@ -43,6 +43,7 @@ gdFS.mkdir('./folderB');
 - `mv`
 - `cd`
 - `rm`
+- `find`
 
 ```TypeScript
 let odFS = new FileSystem<OneDrive>();
