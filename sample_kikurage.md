@@ -1,10 +1,20 @@
 `FileSystem`
 
+## TODO
+
+- OAuth・初期化どうする？どう統一化する？
+
 ## 構造体・エンティティ
 
-`FileSystem`
+### `FileSystem<T>`
 
-`File`
+ストレージTのファイルシステム
+
+### `FileSystem<T>.File`
+
+ストレージTのノード（ファイル、フォルダを含む）
+
+## 例
 
 ### フォルダを作る
 
@@ -62,6 +72,6 @@ let gdFS = new FileSystem<GoogleDrive>();
 
 odFS.mv('./folder', gsFS('./workspace'));
 
-// @TODO: ここはクライアント自信が仲介?
+// @TODO: ここはクライアント自身が仲介?
 //  OneDrive --(Download)--> クライアント --(Upload)--> GoogleDrive
 ```
